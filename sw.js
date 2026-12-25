@@ -1,4 +1,4 @@
-const CACHE_NAME = "ejurnal-ios-pwa-v1";
+const CACHE_NAME = "ejurnal-ios-pwa-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",

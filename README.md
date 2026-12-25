@@ -22,9 +22,9 @@ Aplikasi web **Single Page Application (SPA) + PWA** khusus perangkat **iOS (iPh
 2. Aktifkan **Settings → Pages** di GitHub hingga mendapatkan URL `https://<username>.github.io/<nama-repo>/`.
 3. **Wajib — Daftarkan Domain GitHub Pages ke Google Cloud Console** agar tombol *Masuk dengan Google* bekerja:
    - Buka **Google Cloud Console → APIs & Services → Credentials**.
-   - Edit **OAuth 2.0 Client ID (Web client)**: `582070269779-ad45etf8i5ugvjck08sgl58g806op46b.apps.googleusercontent.com`.
-   - Pada bagian **Authorized JavaScript origins**, tambahkan `https://<username>.github.io`.
-   - Pada bagian **Authorized redirect URIs**, tambahkan URL lengkap SPA iOS Anda (misalnya `https://<username>.github.io/<nama-repo>/` dan `https://<username>.github.io/<nama-repo>/index.html`).
+   - Edit **OAuth 2.0 Client ID (Web client)**: `132074165905-mvvrr6cdfc9n10lehu7k9jnkjf9q9fbo.apps.googleusercontent.com`.
+   - Pada bagian **Authorized JavaScript origins**, pastikan `https://d12ksbt.github.io` sudah terdaftar.
+   - Pada bagian **Authorized redirect URIs** (untuk mode Layar Penuh iOS), tambahkan `https://d12ksbt.github.io/e-jurnal/` dan `https://d12ksbt.github.io/e-jurnal/index.html`.
    - Klik **Save**.
 4. **Update Deployment `Code.gs`:**
    - Salin `Code.gs` terbaru ke Apps Script proyek Master, lalu klik **Deploy → Manage deployments → Edit → New version → Deploy** agar verifikasi aman Google ID Token & `verifyAdminAccess` aktif.

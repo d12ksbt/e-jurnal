@@ -14,7 +14,7 @@
     GURU_WALI_PHOTO_FOLDER_ID: "1rNPvm_rzlRLY7huBFUWNy5Ek-6t4v3Oy",
     WALI_KELAS_PHOTO_FOLDER_ID: "1Caj3fe69roAQgkzM2RFYCLHdF2LJ9Lkh",
     GOOGLE_WEB_CLIENT_ID:
-      "582070269779-ad45etf8i5ugvjck08sgl58g806op46b.apps.googleusercontent.com",
+      "132074165905-mvvrr6cdfc9n10lehu7k9jnkjf9q9fbo.apps.googleusercontent.com",
     DEFAULT_ADMIN_EMAIL: "admin@admin.smk.belajar.id",
     ADMIN_WHATSAPP_INTL: "6285726219997",
     ADMIN_WHATSAPP_DISPLAY: "085726219997",
