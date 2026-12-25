@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark" data-ui="neu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1E222A" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="e-Jurnal" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>e-Jurnal Mengajar — SMK Negeri 1 Mondokan</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./styles/app.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <!-- Root Aplikasi SPA iOS -->
+  <div id="app-root" class="app-root"></div>
+
+  <!-- Layer Modal / Bottom Sheet -->
+  <div id="modal-root" class="modal-root" aria-live="polite"></div>
+
+  <!-- Kartu Mengambang Instal Aplikasi Jurnal Mengajar (Khusus iOS browser non-standalone) -->
+  <div id="install-floating-root" class="install-floating-root"></div>
+
+  <!-- Loading Overlay VSync Halus -->
+  <div id="loading-overlay" class="loading-overlay hidden" role="status" aria-live="assertive">
+    <div class="loading-card">
+      <div class="loading-ring-wrap">
+        <div class="loading-ring-track"></div>
+        <div class="loading-ring-arc"></div>
+        <div class="loading-ring-dot"></div>
+      </div>
+      <div id="loading-title" class="loading-title">Memproses Sinkronisasi Database...</div>
+      <div id="loading-message" class="loading-message">Mohon tunggu sebentar...</div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Area Khusus Cetak / Simpan PDF iOS -->
+  <div id="print-root" class="print-root"></div>
+
+  <!-- Modul SPA (Tanpa Build Tool — Siap Langsung GitHub Pages) -->
+  <script src="./js/config.js"></script>
+  <script src="./js/device-guard.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/auth.js"></script>
+  <script src="./js/export-xlsx.js"></script>
+  <script src="./js/export-pdf.js"></script>
+  <script src="./js/install-banner.js"></script>
+  <script src="./js/views/dashboard.js"></script>
+  <script src="./js/views/journal.js"></script>
+  <script src="./js/views/schedule.js"></script>
+  <script src="./js/views/penilaian.js"></script>
+  <script src="./js/views/notes.js"></script>
+  <script src="./js/views/guru-wali.js"></script>
+  <script src="./js/views/wali-kelas.js"></script>
+  <script src="./js/views/guru-piket.js"></script>
+  <script src="./js/views/utilitas.js"></script>
+  <script src="./js/views/admin.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

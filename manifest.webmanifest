@@ -1,0 +1,26 @@
+{
+  "name": "e-Jurnal Mengajar — SMKN 1 Mondokan",
+  "short_name": "e-Jurnal",
+  "description": "Aplikasi Jurnal Mengajar, Jadwal KBM, Catatan Penilaian, Guru Wali, Wali Kelas, Guru Piket & Utilitas khusus iOS.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1E222A",
+  "theme_color": "#1E222A",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
